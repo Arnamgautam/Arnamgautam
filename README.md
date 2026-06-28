@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-# Hi, I'm Arnam 👋
-
 I'm a software developer passionate about building modern web applications, AI-powered tools, and automation solutions.
 
 I primarily work with React, Next.js, TypeScript, Tailwind CSS, and Node.js, creating responsive websites, admin dashboards, and business applications. I also enjoy exploring AI-assisted development to turn ideas into real products faster.
